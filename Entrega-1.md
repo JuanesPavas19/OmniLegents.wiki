@@ -37,8 +37,8 @@ El beneficio de esta propuesta radica en proporcionar a los usuarios una platafo
 
 ## Funcionalidades Interesantes:
 - Sistema de Lectura Amigable: La idea es que cuando veamos la página de un libro me muestre de cierto color acorde al número de páginas, ya que la idea es que el lector vaya poco a poco mejorando sus hábitos de lectura, si tiene menos de 300 páginas es verde, mayor a 600 es rojo y entre 300 y 600 naranja. (Se desarrolla en pages/libros/ show.html y a futuro en index.html line:23).
-- Visualización de Precios y Ofertas: La idea es que cuando se listan los libros haya un indicador de precios en oferta y se muestren por colores los precios. Por ahora solo cambiaremos el color del precio a rojo cuando supera los 100000, las ofertas serán visibles desde el index en el futuro. (Show.html y a futuro en  index.html).
-- Recordatorios: Se podrán crear recordatorios de lectura, para esta entrega el sistema no será muy robusto pero se podrán crear los recordatorios para más adelante usarlos de forma mucho más práctica y afianzar los hábitos de lectura.(views.py, models.py, recordatorios/)
+- Visualización de Precios y Ofertas: La idea es que cuando se listan los libros haya un indicador de precios en oferta y se muestren por colores los precios. Por ahora solo cambiaremos el color del precio a rojo cuando supera los 100000, las ofertas serán visibles desde el index en el futuro. (Show.html y a futuro en  index.html line:15).
+- Carrito: A pesar de que todavía no se puede comprar en nuestra página, y que preferimos trabajar por etapas algunas clases, decidimos implementar la función de carrito para que el usuario pueda separar sus libros de interés (cart/index.html y views.py line:299).
 - Ordenamiento por precio: Pensamos que otra forma de fomentar la lectura sea la de volverla más accesible, por lo que es ideal que lo libros más baratos se muestren primero. (Views.py line:55).
 
 ## Pantallazos: 
