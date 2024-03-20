@@ -23,6 +23,9 @@ El beneficio de esta propuesta radica en proporcionar a los usuarios una platafo
 ## 3. Diagrama de Clases
 ![image](https://github.com/JuanesPavas19/OmniLegents/assets/110475871/9e6b7b1b-bbc1-4a74-b022-6eaae779339f)
 
+## 4. Diagrama de Arquitectura MVT:
+![image](https://github.com/JuanesPavas19/OmniLegents/assets/110475871/22cca75f-5b8a-4ee8-9041-59d49c2c51b5)
+
 #### Clases Repartidas para la entrega 1:
 - Juan Pavas: Libro y Usuario.
 - Andres Rua: Nota y Carrito.
@@ -32,3 +35,10 @@ El beneficio de esta propuesta radica en proporcionar a los usuarios una platafo
 
 #### Reglas de Programación:
 
+## Funcionalidades Interesantes:
+- Sistema de Lectura Amigable: La idea es que cuando veamos la página de un libro me muestre de cierto color acorde al número de páginas, ya que la idea es que el lector vaya poco a poco mejorando sus hábitos de lectura. Se desarrolla en pages/libros/ index.html y show.html.
+- Visualización de Precios y Ofertas: La idea es que cuando se listan los libros haya un indicador de precios en oferta y se muestren por colores los precios. (Show.html y Views.py)
+- Recordatorios: Se podrán crear recordatorios de lectura, para esta entrega el sistema no será muy robusto pero se podrán crear los recordatorios para más adelante usarlos de forma mucho más práctica y afianzar los hábitos de lectura.(views.py, models.py, recordatorios/)
+- Ordenamiento por precio: Pensamos que otra forma de fomentar la lectura sea la de volverla más accesible, por lo que es ideal que lo libros más baratos se muestren primero.
+
+## Pantallazos: 
