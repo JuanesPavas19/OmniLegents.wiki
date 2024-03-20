@@ -1,4 +1,3 @@
-Welcome to the OmniLegents wiki!
 ## 1. Logo del Equipo:
 ![image](https://github.com/JuanesPavas19/OmniLegents/assets/110475871/45fc9125-d07c-4edb-9ba7-22cc0b97e64f)
 
@@ -31,14 +30,53 @@ El beneficio de esta propuesta radica en proporcionar a los usuarios una platafo
 - Andres Rua: Nota y Carrito.
 - Jose Valencia: Review y Recordatorio.
 
-#### Guia de Estilo de Programación:
+### Guia de Estilo de Programación:
+#### Python: 
+- Utilizar el estilo de codificación [PEP 8](https://www.python.org/dev/peps/pep-0008/) para escribir código Python.
+- Usar nombres descriptivos para variables, funciones, clases y métodos.
+- Limita la longitud de las líneas de código a 79 caracteres.
 
-#### Reglas de Programación:
+#### HTML:
+- Utilizar HTML semántico para mejorar la accesibilidad y la indexación del contenido por parte de los motores de búsqueda.
+- Usar sangrías y espacios en blanco de manera consistente para mejorar la legibilidad del código HTML.
+- Usar clases y IDs significativos y descriptivos en los elementos HTML para facilitar el mantenimiento y el desarrollo posterior.
+
+#### CSS:
+- Utilizar una metodología de organización de estilos CSS como BEM (Block, Element, Modifier) o SMACSS (Scalable and Modular Architecture for CSS) para mantener un código CSS limpio y modular.
+- Minimizar el uso de estilos en línea y utiliza hojas de estilo externas siempre que sea posible para mejorar el mantenimiento y la reutilización del código.
+
+### Reglas de Programación:
+#### Controladores (Views)
+- Cada vista debe ser responsable de una sola tarea y seguir el principio de responsabilidad única.
+- Usar vistas basadas en clases (CBV) siempre que sea posible para fomentar la reutilización del código y mantener una estructura organizada.
+
+#### Modelos
+- Mantener los modelos simples y coherentes siguiendo el principio de diseño de base de datos relacional.
+- Utilizar nombres de modelos en singular para mayor claridad y coherencia.
+
+#### Vistas
+- Todas las vistas deben devolver una respuesta HTTP válida, ya sea una página HTML, JSON u otro formato según sea necesario.
+- Evitar la lógica de negocio compleja en las vistas y traslada la mayor parte de la lógica a los modelos o a funciones auxiliares.
+
+#### Rutas (URLs)
+- Cada URL debe estar asociada a una vista específica.
+- Utilizar nombres de URL descriptivos y significativos para facilitar el mantenimiento y la comprensión del enrutamiento en tu aplicación.
+
+#### Plantillas (Templates)
+- Extiende del template base (base.html) en todas las plantillas para mantener una apariencia coherente en toda la aplicación.
+- Utiliza la herencia de plantillas y los bloques de contenido para reutilizar el código HTML común en diferentes páginas.
+
+#### Variables y Métodos
+- Utilizar nombres descriptivos para las variables, como "tipo_usuario", para mejorar la comprensión del código y su mantenimiento.
+- Utilizar nombres de métodos significativos y en mayúsculas con todas las letras iniciales, como "LibroListView", para seguir las convenciones de Python y mejorar la legibilidad del código.
 
 ## Funcionalidades Interesantes:
 - Sistema de Lectura Amigable: La idea es que cuando veamos la página de un libro me muestre de cierto color acorde al número de páginas, ya que la idea es que el lector vaya poco a poco mejorando sus hábitos de lectura, si tiene menos de 300 páginas es verde, mayor a 600 es rojo y entre 300 y 600 naranja. (Se desarrolla en pages/libros/ show.html y a futuro en index.html line:23).
+
 - Visualización de Precios y Ofertas: La idea es que cuando se listan los libros haya un indicador de precios en oferta y se muestren por colores los precios. Por ahora solo cambiaremos el color del precio a rojo cuando supera los 100000, las ofertas serán visibles desde el index en el futuro. (Show.html y a futuro en  index.html line:15).
+
 - Carrito: A pesar de que todavía no se puede comprar en nuestra página, y que preferimos trabajar por etapas algunas clases, decidimos implementar la función de carrito para que el usuario pueda separar sus libros de interés (cart/index.html y views.py line:299).
+
 - Ordenamiento por precio: Pensamos que otra forma de fomentar la lectura sea la de volverla más accesible, por lo que es ideal que lo libros más baratos se muestren primero. (Views.py line:55).
 
 ## Pantallazos: 
