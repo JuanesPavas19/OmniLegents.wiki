@@ -42,3 +42,18 @@ El beneficio de esta propuesta radica en proporcionar a los usuarios una platafo
 - Ordenamiento por precio: Pensamos que otra forma de fomentar la lectura sea la de volverla más accesible, por lo que es ideal que lo libros más baratos se muestren primero. (Views.py line:55).
 
 ## Pantallazos: 
+Libros debidamente ordenados (Vista Admin):
+![image](https://github.com/JuanesPavas19/OmniLegents/assets/110475871/c1a7b0bc-86d3-496c-9e6b-299c107e8bfd)
+Libros debidamente ordenados (Vista Cliente):
+![image](https://github.com/JuanesPavas19/OmniLegents/assets/110475871/e5c46b1e-6bfc-4f5d-90a5-bf315ed4ff21)
+
+- Función de Carrito:
+![image](https://github.com/JuanesPavas19/OmniLegents/assets/110475871/57270f92-d59d-4e54-902e-4b5165e9a67e)
+
+- registro e Inicio de Sesión:
+![image](https://github.com/JuanesPavas19/OmniLegents/assets/110475871/7d5053af-ef26-4e81-a440-9a18b2aa1111)
+Vista usuario con sesión Iniciada:
+![image](https://github.com/JuanesPavas19/OmniLegents/assets/110475871/b3e1865e-8925-43f1-ab25-34538164aa06)
+
+Vistas Comparadas de Inicio y Registro:
+![image](https://github.com/JuanesPavas19/OmniLegents/assets/110475871/101d80ba-0358-4479-a7b9-f69f4251c05b)
